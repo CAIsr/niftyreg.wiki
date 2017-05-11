@@ -1,3 +1,11 @@
+# Table to Content
+* [Requirements](#requirements)
+* [Install from source](#install-from-source)
+ * [Compile and install the source on Windows](#compile-and-install-the-source-on-windows)
+ * [Compile and install the source on Linux and MacOs](#compile-and-install-the-source-on-linux-and-macos)
+ * [CMake configuration Niftyreg specific options](#cMake-configuration-niftyreg-specific-options)
+
+
 # Requirements
 
 <br>
@@ -59,7 +67,11 @@ Double click on the file `NiftyReg.sln` and Visual Studio will start up. In Visu
 
 `ccmake <niftyreg_source_file_path>`
 
-* Press the `c` key to configure the project. Set CMAKE_INSTALL_PREFIX to `niftyreg_install`
+* Press the `c` key to configure the project. Set CMAKE_INSTALL_PREFIX to `niftyreg_install`. Below is an example after the option configuration on MacOs:
+
+![ccmake-mac](/uploads/6324d59bf3a4d38718fe8f8f055ea2dd/ccmake-mac.png)
+
+
 
 * Once all the options have been configured, press `c` to configure and then `g` to generate.
 
