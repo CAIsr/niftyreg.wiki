@@ -79,3 +79,15 @@ export PATH
 * After opening a new terminal, you should be able to run:
 
 `reg_f3d -h`
+
+## CMake configuration Niftyreg specific options
+| Option | Description |
+|--------|-------------|
+|BUILD_ALL_DEP| If set to ON, the z library will be build even if it is available on the computer.|
+|BUILD_DEV| If set to ON, some part of the code under development will be build.|
+|BUILD_SHARED_LIBS| If set to ON, the NiftyReg libraries will be build as shared. They are built as static by default.|
+|BUILD_TESTING| If set to ON, the data for testing as well as the unit tests will be build. It requires matlab to generate the test data.|
+|USE_CUDA| If set to ON, the code is compiled using CUDA.|
+|USE_OPENCL| If set to ON, the code is compiled using OpenCL|
+|USE_OPENMP| If set to ON, the code is compiled using OpenMP. Not that this can not be done with a clang compiler.|
+|USE_SSD| If set to ON, the code is compiled using SSE. SSE code is mostly present in the cubic spline deformation field computation. |
