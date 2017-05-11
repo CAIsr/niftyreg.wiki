@@ -1,4 +1,4 @@
-# Table to Content
+# Table of Content
 * [Requirements](#requirements)
 * [Install from source](#install-from-source)
  * [Compile and install the source on Windows](#compile-and-install-the-source-on-windows)
