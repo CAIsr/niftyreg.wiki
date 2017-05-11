@@ -48,3 +48,34 @@ Note that the [cmiclab](https://cmiclab.cs.ucl.ac.uk/mmodat/niftyreg) repository
 Double click on the file `NiftyReg.sln` and Visual Studio will start up. In Visual Studio select build type, for generic use select Release and build the project (hit F7). Once the build is finished select and run the install task (Right Click on Install > Project Only > Build only Install). This will install NiftyReg to the folder you selected earlier.
 
 * You could then install the `niftyreg_install` folder to your system path.
+
+## Compile and install the source on Linux or MacOs
+
+* Create the folders `niftyreg_build` and `niftyreg_install`:
+
+`mkdir niftyreg_{build,install}`
+
+* In the terminal, change directory to the `niftyreg_build` folder and run the following command:
+
+`ccmake <niftyreg_source_file_path>`
+
+* Press the `c` key to configure the project. Set CMAKE_INSTALL_PREFIX to `niftyreg_install`
+
+* Once all the options have been configured, press `c` to configure and then `g` to generate.
+
+* In the terminal run the following commands:
+
+`make`
+
+`make install`
+
+* The code will be installed in `niftyreg_install` and you can update your `~/.profile` or `~/.basrc` file with the following lines:
+```
+export NIFTYREG_INSTALL=niftyreg_install
+PATH=${PATH}:${NIFTYREG_INSTALL}/bin
+export PATH
+```
+
+* After opening a new terminal, you should be able to run:
+
+`reg_f3d -h`
