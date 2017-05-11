@@ -11,6 +11,8 @@ It contains tools for efficient medical image registration, rigid, affine and no
 
 [Examples](example)
 
+[Nightly build - Dashboard](http://cdash.cmiclab.cs.ucl.ac.uk/index.php?project=NiftyReg)
+
 # Contributors (over the year and in no particular order)
 - Marc Modat
 - Benoit Presles
