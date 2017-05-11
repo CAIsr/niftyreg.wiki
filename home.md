@@ -7,11 +7,13 @@ It contains tools for efficient medical image registration, rigid, affine and no
 
 [How to install NiftyReg](install)
 
-[List of executables](executable)
+[List of executables TODO](executable)
 
-[Examples](example)
+[Examples TODO](example)
 
 [Nightly build - Dashboard](http://cdash.cmiclab.cs.ucl.ac.uk/index.php?project=NiftyReg)
+
+[Report an issue](https://cmiclab.cs.ucl.ac.uk/mmodat/niftyreg/issues) - Requires to create a cmiclab account.
 
 # Contributors (over the year and in no particular order)
 - Marc Modat
