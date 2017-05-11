@@ -2,7 +2,7 @@
 
 <br>
  
-* CMake is an open-source cross-platform build system. You can download it from  [http://www.cmake.org/download/ here].
+* CMake is an open-source cross-platform build system. You can download it from  [here](http://www.cmake.org/download/).
 
 <br>
  
