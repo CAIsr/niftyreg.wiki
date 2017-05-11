@@ -2,8 +2,8 @@
 * [Requirements](#requirements)
 * [Install from source](#install-from-source)
  * [Compile and install the source on Windows](#compile-and-install-the-source-on-windows)
- * [Compile and install the source on Linux and MacOs](#compile-and-install-the-source-on-linux-and-macos)
- * [CMake configuration Niftyreg specific options](#cMake-configuration-niftyreg-specific-options)
+ * [Compile and install the source on Linux and MacOs](#compile-and-install-the-source-on-linux-or-macos)
+ * [CMake configuration Niftyreg specific options](#cmake-configuration-niftyreg-specific-options)
 
 
 # Requirements
