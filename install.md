@@ -4,7 +4,8 @@
  * [Compile and install the source on Windows](#compile-and-install-the-source-on-windows)
  * [Compile and install the source on Linux and MacOs](#compile-and-install-the-source-on-linux-or-macos)
  * [CMake configuration Niftyreg specific options](#cmake-configuration-niftyreg-specific-options)
-
+ * [Building the unit tests](#building-the-unit-tests)
+ * [MacOs specific - Compiling with OpenMP and CUDA/OPENCL](#macos-specific---compiling-with-openmp-and-cuda/opencl)
 
 # Requirements
 
@@ -93,6 +94,7 @@ export PATH
 `reg_f3d -h`
 
 ## CMake configuration Niftyreg specific options
+
 | Option | Description |
 |--------|-------------|
 |BUILD_ALL_DEP| If set to ON, the z library will be build even if it is available on the computer.|
@@ -103,3 +105,21 @@ export PATH
 |USE_OPENCL| If set to ON, the code is compiled using OpenCL|
 |USE_OPENMP| If set to ON, the code is compiled using OpenMP. Not that this can not be done with a clang compiler.|
 |USE_SSD| If set to ON, the code is compiled using SSE. SSE code is mostly present in the cubic spline deformation field computation. |
+
+## Building the unit tests
+
+When the `BUILD_TESTING` flag is CMake is set to ON, the relevant data and executables are generated. The data are generated using Matlab, hence the need to have matlab installed, from one 2D and one 3D image provided by the user. These images are provided through the variables `TESTING_2D_FILE` and `TESTING_3D_FILE` to CMake. The Matlab root path can be specified using the `Matlab_ROOT_DIR` variable if it is not automatically detected.
+
+
+## MacOs specific - Compiling with OpenMP and CUDA/OPENCL
+
+CUDA on MacOs is not compatible with gcc and requires clang as a compiler while OpenMP is not supported by clang but is supported by gcc. In order to compile NiftyReg with both OpenMP and CUDA, one need to compile the C/C++ code with gcc and the CUDA code with clang. This can be achieved by setting the following variables accordingly:
+
+`CMAKE_C_COMPILER` and `CMAKE_CXX_COMPILER` to gcc and g++ respectively and `CUDA_HOST_COMPILER` to clang.
+
+The following command line can be use to set up all relevant variables directly:
+```
+ccmake -DCUDA_HOST_COMPILER=/usr/bin/clang \
+-DCMAKE_C_COMPILER=<path-to-gcc> -DCMAKE_CXX_COMPILER=<path-to-g++> \
+-DUSE_CUDA=ON -DUSE_OPENMP=ON -DUSE_OPENCL=ON <path-to-niftyreg-source>
+```
