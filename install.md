@@ -5,7 +5,7 @@
  * [Compile and install the source on Linux and MacOs](#compile-and-install-the-source-on-linux-or-macos)
  * [CMake configuration Niftyreg specific options](#cmake-configuration-niftyreg-specific-options)
  * [Building the unit tests](#building-the-unit-tests)
- * [MacOs specific - Compiling with OpenMP and CUDA/OPENCL](#macos-specific---compiling-with-openmp-and-cuda/opencl)
+ * [Compiling with OpenMP and CUDA on MacOs](#compiling-with-openmp-and-cuda-on-macos)
 
 # Requirements
 
@@ -111,7 +111,7 @@ export PATH
 When the `BUILD_TESTING` flag is CMake is set to ON, the relevant data and executables are generated. The data are generated using Matlab, hence the need to have matlab installed, from one 2D and one 3D image provided by the user. These images are provided through the variables `TESTING_2D_FILE` and `TESTING_3D_FILE` to CMake. The Matlab root path can be specified using the `Matlab_ROOT_DIR` variable if it is not automatically detected.
 
 
-## MacOs specific - Compiling with OpenMP and CUDA/OPENCL
+## Compiling with OpenMP and CUDA on MacOs
 
 CUDA on MacOs is not compatible with gcc and requires clang as a compiler while OpenMP is not supported by clang but is supported by gcc. In order to compile NiftyReg with both OpenMP and CUDA, one need to compile the C/C++ code with gcc and the CUDA code with clang. This can be achieved by setting the following variables accordingly:
 
